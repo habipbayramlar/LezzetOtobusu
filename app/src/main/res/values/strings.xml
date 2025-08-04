@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Lezzet Otobusu</string>
+
+    <string-array name="categories_array">
+        <item>Hepsi</item>
+        <item>Kahvaltılık</item>
+        <item>Ara Öğün</item>
+        <item>Ana Yemek</item>
+        <item>Tatlı</item>
+        <item>Çorba</item>
+        <item>Atıştırmalık</item>
+        <item>Salata</item>
+
+    </string-array>
+    <string name="recipe_image">Tarif resmi</string>
+    <string name="add_recipe">Tarif Ekle</string>
+
+
+</resources>

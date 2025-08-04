@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.LezzetOtobusu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FEBF9277</item> <!-- Turuncu -->
+        <item name="colorPrimaryVariant">#73543D</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFAB91</item>
+        <item name="colorOnSecondary">#000000</item>
+
+    </style>
+
+    <style name="Theme.LezzetOtobusu" parent="Base.Theme.LezzetOtobusu" />
+</resources>

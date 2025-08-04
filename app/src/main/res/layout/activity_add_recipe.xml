@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:fillViewport="true"
+    android:background="@drawable/image_background">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/editTitle"
+            android:hint="Tarif Başlığı"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:inputType="textPersonName"
+            android:background="@drawable/rounded_edittext" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Malzemeler"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp"
+            android:paddingHorizontal="4dp">
+
+            <EditText
+                android:id="@+id/editSingleIngredient"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:hint="Malzeme girin"
+                android:inputType="text"
+                android:background="@drawable/rounded_edittext"
+                android:paddingHorizontal="12dp" />
+
+            <Button
+                android:id="@+id/buttonAddIngredient"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:text="Ekle"
+                android:layout_marginStart="8dp"
+                android:src="@drawable/ic_add"
+                android:backgroundTint="@color/gahve"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Girilen Malzemeler"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerIngredients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Girilen Malzemeler"
+            android:minHeight="40dp"
+            android:background="@drawable/rounded_background"
+            android:padding="4dp"
+            android:nestedScrollingEnabled="false" />
+
+        <TextView
+            android:id="@+id/textIngredientsList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="16sp"
+            android:padding="4dp"
+            android:textColor="#000"
+            android:background="#00FFFFFF" />
+
+        <EditText
+            android:id="@+id/editSteps"
+            android:hint="Hazırlık Aşamaları"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:minLines="5"
+            android:padding="12dp"
+            android:textSize="16sp"
+            android:gravity="top|start"
+            android:inputType="textMultiLine"
+            android:background="@drawable/rounded_edittext" />
+
+        <!-- Kategori Spinner -->
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/rounded_edittext"/>
+
+        <!-- Seçilen Görsel -->
+        <ImageView
+            android:id="@+id/imageRecipe"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/rounded_background"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btnSelectImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resim Seç"
+            android:layout_marginTop="20dp"
+            android:src="@drawable/ic_add"
+            android:backgroundTint="@color/gahve"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Kaydet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:src="@drawable/ic_add"
+            android:backgroundTint="@color/gahve"/>
+    </LinearLayout>
+</ScrollView>
